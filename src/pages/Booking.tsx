@@ -91,7 +91,6 @@ export function Booking() {
             <p className="mt-2 text-body-sm text-neutral-600">
               {locale === 'bn' ? `অনুমানিক অপেক্ষা: ${bookingData.estimatedWait} মিনিট` : `Est. wait: ${bookingData.estimatedWait} min`}
             </p>
-          </p>
           </div>
           <p className="text-body-sm text-neutral-500 mb-6">
             {locale === 'bn' ? 'সকাল ৬টা থেকে ৮টা পর্যন্ত ক্লিনিকে আসুন।' : 'Visit clinic between 6-8 AM.'}

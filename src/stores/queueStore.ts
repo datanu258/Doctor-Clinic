@@ -286,7 +286,7 @@ export const useQueueStore = create<QueueStore>()(
         set((state) => ({
           toasts: [
             ...state.toasts,
-            { ...toast, id: `toast-${Date.now()}-${Math.random().toString(36).substr(2, 9)} },
+            { ...toast, id: `toast-${Date.now()}-${Math.random().toString(36).substr(2, 9)}` },
           ],
         })),
 
